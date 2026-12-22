@@ -3,7 +3,7 @@
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-semkodi.github.io%2Fibv-ff9a3c?style=for-the-badge&logo=google-chrome&logoColor=white)](https://semkodi.github.io/ibv/)
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Developer](https://img.shields.io/badge/Entwickler-Semir%20Borogovac-27c93f?style=for-the-badge)](https://semirborogovac.de)
+[![Developer](https://img.shields.io/badge/Entwickler-Semir%20Borogovac-27c93f?style=for-the-badge)](https://semkodi.github.io/Portfolio/)
 
 > Moderne Webplattform & interaktiver B2B-Produktkatalog für **IBV Engelhardt** (Industrievertrieb für Ferritkerne, Spulen, Drosseln und induktive Bauelemente aus Kassel). Kunden können technische Spezifikationen filtern und Bauteile direkt in einem interaktiven Anfragekorb bündeln.
 
@@ -12,7 +12,7 @@
 ## 🌐 Live-Anwendung & Links
 
 - **Live-Demo:** [https://semkodi.github.io/ibv/](https://semkodi.github.io/ibv/)
-- **Entwickler-Portfolio:** [https://semirborogovac.de](https://semirborogovac.de)
+- **Entwickler-Portfolio:** [https://semkodi.github.io/Portfolio/](https://semkodi.github.io/Portfolio/)
 
 ---
 
@@ -90,5 +90,5 @@ npm run dev
 
 **Semir Borogovac**  
 *Fachinformatiker für Anwendungsentwicklung (IHK Koblenz, Abschluss Januar 2027)*  
-- **Website:** [semirborogovac.de](https://semirborogovac.de)  
+- **Website:** [semkodi.github.io/Portfolio](https://semkodi.github.io/Portfolio/)  
 - **GitHub:** [@Semkodi](https://github.com/Semkodi)  
